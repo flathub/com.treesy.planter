@@ -23,8 +23,8 @@ modules:
     sources:
       - type: archive
         only-arches: [x86_64]
-        url: https://github.com/docforceGmbH/Planter-Flathub-Releases/releases/download/v0.19.14.0/planter-linux-x64.tar.gz
-        sha256: '1c02d744089081e36ebde541cdd0388751b619f45bf8d02d0be7b835eec453bd'
+        url: https://github.com/docforceGmbH/Planter-Flathub-Releases/releases/download/v0.19.15.0/planter-linux-x64.tar.gz
+        sha256: '0cce24cef0d435cebaa668a0bb7832ba4e965a044cbb3fff486d5544e52be0b7'
         strip-components: 1
         dest: payload
         x-checker-data:
@@ -34,8 +34,8 @@ modules:
           url-query: '.assets[] | select(.name == "planter-linux-x64.tar.gz") | .browser_download_url'
       - type: archive
         only-arches: [aarch64]
-        url: https://github.com/docforceGmbH/Planter-Flathub-Releases/releases/download/v0.19.14.0/planter-linux-arm64.tar.gz
-        sha256: 'd0e4c20a92577581b4cb19e9c11e3d1cebfb8c220c04dabe488ed748931ef2b9'
+        url: https://github.com/docforceGmbH/Planter-Flathub-Releases/releases/download/v0.19.15.0/planter-linux-arm64.tar.gz
+        sha256: '3265a703bbc342753da36c0f676df725f41fe37ed2c0d3e58615596f41a3d2fd'
         strip-components: 1
         dest: payload
         x-checker-data:
